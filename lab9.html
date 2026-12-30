@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Online Book Store</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: white;
+            margin: 20px;
+        }
+
+        header {
+            background-color: chocolate;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .box {
+            background-color: #f5e6d3;
+            text-align: center;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 2px 2px 6px lightgray;
+        }
+
+        .box h3 {
+            color: #493b30;
+        }
+
+        .price {
+            color: green;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        @media screen and (max-width: 900px) {
+            .container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            header {
+                background-color: green;
+            }
+        }
+
+        @media screen and (max-width: 600px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+
+            header {
+                background-color: blue;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        Online Book Store
+    </header>
+
+    <div class="container">
+
+        <div class="box">
+            <h3>Python</h3>
+            <p class="price">₹499</p>
+        </div>
+
+        <div class="box">
+            <h3>Java</h3>
+            <p class="price">₹599</p>
+        </div>
+
+        <div class="box">
+            <h3>Web Design</h3>
+            <p class="price">₹399</p>
+        </div>
+
+        <div class="box">
+            <h3>Databases</h3>
+            <p class="price">₹449</p>
+        </div>
+
+        <div class="box">
+            <h3>Networks</h3>
+            <p class="price">₹549</p>
+        </div>
+
+        <div class="box">
+            <h3>AI Basics</h3>
+            <p class="price">₹349</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
